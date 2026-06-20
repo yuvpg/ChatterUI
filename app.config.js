@@ -114,7 +114,7 @@ module.exports = {
                 origin: false,
             },
             eas: {
-                projectId: 'd588a96a-5eb0-457a-85bc-e21acfdc60e9',
+            	projectId: "89137ce2-e883-4758-9860-191e6a85b46e"
             },
         },
     },
