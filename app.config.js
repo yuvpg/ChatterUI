@@ -35,6 +35,7 @@ module.exports = {
                 'android.permission.WAKE_LOCK',
                 'android.permission.FOREGROUND_SERVICE_DATA_SYNC',
             ],
+            hermes: true
         },
         web: {
             bundler: 'metro',
