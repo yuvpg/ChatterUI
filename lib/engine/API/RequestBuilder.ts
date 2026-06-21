@@ -63,6 +63,11 @@ const ollamaRequest = async ({ payloadFields, model, stop, prompt }: Field) => {
         keep_alive = payloadFields.keep_alive as number
         delete payloadFields.keep_alive
     }
+    let think = false
+    if (payloadFields.enable_thinking) {
+        think = payloadFields.enable_thinking as boolean
+        delete payloadFields.enable_thinking
+    }
 
     return {
         options: {
@@ -70,6 +75,7 @@ const ollamaRequest = async ({ payloadFields, model, stop, prompt }: Field) => {
             ...stop,
         },
         keep_alive: keep_alive + 'm',
+        think: think,
         ...model,
         ...prompt,
         raw: true,
